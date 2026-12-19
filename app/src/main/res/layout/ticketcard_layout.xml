@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="5dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="5dp"
+    app:cardMaxElevation="5dp"
+    app:cardPreventCornerOverlap="true"
+    app:cardUseCompatPadding="true">
+
+    <!-- In the above cardview widget cardelevation property will give elevation to your card view
+        card corner radius will provide radius to your card view card background color will give
+        background color to your card view card max elevation will give the cardview maximum
+        elevation card prevent corner overlap will add padding to CardView on v20 and before to
+        prevent intersections between the Card content and rounded corners. Card use compact padding
+        will add padding in API v21+ as well to have the same measurements with previous versions -->
+
+    <RelativeLayout
+        android:id="@+id/relatecard"
+        android:layout_width="370dp"
+        android:layout_height="250dp"
+        android:background="#CCC9C9">
+
+        <!-- ImageVIew to display our Temple Image -->
+
+        <!-- Text View to display Temple Name -->
+        <ImageView
+            android:id="@+id/idIVTempleImage"
+            android:layout_width="147dp"
+            android:layout_height="119dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="10dp"
+            android:contentDescription="@string/app_name"
+            android:padding="5dp"
+            android:src="@drawable/avatar" />
+
+        <!-- Text VIew to display Temple Location -->
+        <!-- Image used in present in drawable folder -->
+
+        <TextView
+            android:id="@+id/idTVTempleName"
+            android:layout_width="152dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="15dp"
+            android:layout_toEndOf="@id/idIVTempleImage"
+            android:text="temple_name"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/idTVTempleLocation"
+            android:layout_width="152dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/idTVTempleName"
+            android:layout_marginStart="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_toEndOf="@id/idIVTempleImage"
+            android:background="#EDC38D"
+            android:drawablePadding="2dp"
+            android:text="temple_location"
+            android:textAlignment="viewStart"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:drawableStartCompat="@drawable/ic_baseline_location_on_24" />
+
+        <TextView
+            android:id="@+id/TvType"
+            android:layout_width="303dp"
+            android:layout_height="27dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="148dp"
+            android:layout_marginEnd="52dp"
+            android:layout_marginBottom="75dp"
+            android:text="Type"
+            android:textAlignment="center"
+            android:textColor="#0C2CE1"
+            android:textSize="18sp"
+            android:textStyle="bold|italic" />
+
+        <TextView
+            android:id="@+id/TvDate"
+            android:layout_width="124dp"
+            android:layout_height="27dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="19dp"
+            android:layout_marginTop="197dp"
+            android:layout_marginEnd="226dp"
+            android:layout_marginBottom="30dp"
+            android:drawableStart="@drawable/ic_baseline_prof_calendar"
+            android:text="Date"
+            android:textColor="#050505"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/TvCount"
+            android:layout_width="78dp"
+            android:layout_height="28dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="156dp"
+            android:layout_marginTop="197dp"
+            android:layout_marginEnd="135dp"
+            android:layout_marginBottom="28dp"
+            android:drawableStart="@drawable/ic_baseline_book_people"
+            android:text="Count"
+            android:textColor="#070707"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/TvAmount"
+            android:layout_width="78dp"
+            android:layout_height="22dp"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="247dp"
+            android:layout_marginTop="197dp"
+            android:layout_marginEnd="25dp"
+            android:layout_marginBottom="29dp"
+            android:drawableStart="@drawable/ic_baseline_currency_rupee_24"
+            android:text="Amount"
+            android:textColor="#090909"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

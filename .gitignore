@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+gradle/*
+!gradle/wrapper/
+gradle/wrapper/dists/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (optional: uncomment below if you want to keep Firebase keys private)
+# google-services.json
+
+# Log files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db

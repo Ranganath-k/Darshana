@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "878453271911",
+    "project_id": "darshana-6ae83",
+    "storage_bucket": "darshana-6ae83.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878453271911:android:9734bc16e48622a3f153c2",
+        "android_client_info": {
+          "package_name": "com.android.darshana"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "878453271911-gs227m7orgofn910levsndh9iu10g0oc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.android.darshana",
+            "certificate_hash": "be1a1d7ff8fb47a8c84b85c1bea394ac2ef46751"
+          }
+        },
+        {
+          "client_id": "878453271911-03uol5nulb33f36mnr2lfgp9d0tql1r3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKCPGcYrc4mOUUVmVC40ew3xGRRLZ5kB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "878453271911-03uol5nulb33f36mnr2lfgp9d0tql1r3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Darshana</string>
+    <string name="login">Login</string>
+    <string name="email_address">Email address</string>
+    <string name="password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="or">Or, login with</string>
+    <string name="fullStop">.</string>
+    <string name="don_t_have_an_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_registered">Already registered?</string>
+    <string name="by_signing_up_you_agree_to_our_terms_conditions_and_privacy_policy"><![CDATA[By signing up, you agree to our Terms & Conditions and Privacy Policy]]></string>
+    <string name="full_name">Full name</string>
+    <string name="welcome">Welcome,</string>
+    <string name="name">Name</string>
+    <string name="logout">Logout</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="aboutus">Darshana, an application based service, Temple Rituals and Technology while working towards offering a digital solution to Temples so as to enhance their level of engagement with their devotees.</string>
+    <string-array name="rashi">
+        <item><i>..<u>Please Select Your Rashi</u>..</i></item>
+        <item>Mesha</item>
+        <item>Vrishbha</item>
+        <item>Mithuna</item>
+        <item>Karkata</item>
+        <item>Simha</item>
+        <item>Kanya</item>
+        <item>Tula</item>
+        <item>Vrishika</item>
+        <item>Dhanu</item>
+        <item>Makara</item>
+        <item>Khumbha</item>
+        <item>Meena</item>
+    </string-array>
+    <string-array name="pujas">
+        <item><i>..<u>Please Select the Pujas</u>..</i></item>
+        <item>Elaneer Abhishekam(Rs.101)</item>
+        <item>Udayasthamana Puja(Rs.551)</item>
+        <item>Puspalankara Puja(Rs.551)</item>
+        <item>Deepalakrama(Rs.501)</item>
+        <item>Nithyapuja(Rs.250)</item>
+        <item>Roga Shanthi puja(Rs.101)</item>
+        <item>Kalasha Puja(Rs.501)</item>
+        <item>Janmanakshathra Puja(Rs.300)</item>
+        <item>Ganapathi Homam(Rs.151)</item>
+        <item>Kunkumaarchana(Rs.531)</item>
+        <item>Birthday Puja(Rs.501)</item>
+        <item>Ghee Abhishekam(Rs.901)</item>
+        <item>Milk Abhishekam(Rs.751)</item>
+        <item>Navagraha Puja(Rs.250)</item>
+        </string-array>
+
+
+
+</resources>
